@@ -1,6 +1,16 @@
-# weather ![Build Status](https://github.com/codespider/weather/workflows/Weather%20App%20build%20CI/badge.svg)
+# weather ![Maintenance](https://img.shields.io/badge/Maintenance-Archived-lightgrey)
 
-FIXME: description
+An experimental weather forecasting project started in 2020
+to evaluate rainfall predictions from multiple weather providers
+and explore the possibility of generating more accurate forecasts.
+
+Implemented in Clojure with AccuWeather integration, H2 storage,
+database migrations and a command-line interface.
+
+Development stopped before multi-provider integration and
+forecast evaluation were completed.
+
+Preserved for historical reference.
 
 ## Installation
 
